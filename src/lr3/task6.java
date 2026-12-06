@@ -24,3 +24,4 @@ public class task6 {
         in.close();
     }
 }
+
