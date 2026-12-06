@@ -1,12 +1,10 @@
 import java.util.Scanner;
-import java.io.PrintWriter;
 
 public class Main1293 {
 
     public static void main(String[] args) {
 
         Scanner in = new Scanner(System.in);
-        PrintWriter out = new PrintWriter(System.out);
 
         int n = in.nextInt();
         int a = in.nextInt();
@@ -14,7 +12,6 @@ public class Main1293 {
 
         int res = (n * (a*b)) * 2;
 
-        out.println(res);
-        out.flush();
+        System.out.println(res);
     }
 }
