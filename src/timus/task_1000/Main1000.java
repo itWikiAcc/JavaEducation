@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Main2066 {
+public class Main1000 {
 
     public static void main(String[] args) {
 
